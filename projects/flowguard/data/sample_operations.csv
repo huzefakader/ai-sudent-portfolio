@@ -1,0 +1,11 @@
+record_id,department,owner,amount,status,due_date
+WF-1001,IT,Asha,12500,Approved,2026-12-10
+WF-1002,Finance,Rohan,78000,Pending,2026-12-02
+WF-1003,HR,Meera,0,Pending,2026-12-04
+WF-1004,IT,Asha,12500,Approved,2026-12-10
+WF-1005,Operations,Kabir,92000,Pending,2026-11-28
+WF-1006,Finance,Rohan,24000,Approved,2026-12-15
+WF-1007,HR,,18000,Pending,2026-12-08
+WF-1008,Operations,Kabir,45000,Rejected,2026-12-01
+WF-1009,IT,Neha,63000,Pending,2026-12-12
+WF-1010,Finance,Rohan,78000,Pending,2026-12-02

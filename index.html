@@ -1,0 +1,46 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Project Portfolio</title><style>
+:root{--navy:#101d36;--blue:#315ee8;--muted:#64748b;--line:#e4eaf3}
+*{box-sizing:border-box}body{margin:0;background:#f5f7fb;color:#17243b;font-family:Inter,Segoe UI,Arial,sans-serif}
+header{background:linear-gradient(120deg,#101d36,#24477f 70%,#315ee8);color:white;padding:64px max(6vw,24px) 58px}
+nav{display:flex;justify-content:space-between;align-items:center;max-width:1120px;margin:auto;color:#dce6ff;font-size:14px}
+.hero{max-width:1120px;margin:55px auto 0}.eyebrow{font-size:12px;letter-spacing:.16em;font-weight:700;color:#b9cbff;text-transform:uppercase}
+h1{font-size:clamp(38px,6vw,64px);line-height:1.05;letter-spacing:-.04em;margin:16px 0;max-width:780px}
+.hero p{font-size:18px;line-height:1.6;color:#dce6ff;max-width:680px}
+.wrap{max-width:1120px;margin:0 auto;padding:38px 24px 70px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:-12px}
+.stat,.card,.principle{background:white;border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:0 8px 25px #1b2d4e0a}
+.stat b{display:block;font-size:25px}.stat span,.muted{color:var(--muted);font-size:13px}
+h2{font-size:27px;letter-spacing:-.03em;margin:42px 0 8px}.intro{color:var(--muted);margin:0 0 20px}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.card{padding:24px;display:flex;flex-direction:column;min-height:245px}
+.num{font-size:12px;color:var(--blue);font-weight:800;letter-spacing:.12em}
+.card h3{font-size:22px;margin:12px 0 8px}.card p{color:var(--muted);line-height:1.55;margin:0 0 15px}
+.tag{font-size:12px;background:#edf2ff;color:#3152bd;border-radius:30px;padding:7px 10px;display:inline-block;align-self:flex-start}
+.links{display:flex;gap:14px;margin-top:auto;padding-top:22px;flex-wrap:wrap}
+a{color:var(--blue);font-weight:700;text-decoration:none}a:hover{text-decoration:underline}
+.principles{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.principle h3{margin:0 0 7px}.principle p{margin:0;color:var(--muted);line-height:1.55}
+footer{background:#101d36;color:#cbd5e1;padding:28px max(6vw,24px);font-size:13px}
+@media(max-width:700px){.cards,.principles,.stats{grid-template-columns:1fr}.hero{margin-top:38px}}
+</style></head><body>
+<header><nav><strong>AI PROJECT PORTFOLIO</strong><span>Applied AI · Python · Streamlit</span></nav>
+<div class="hero"><div class="eyebrow">Four practical AI-agent exercises</div><h1>Building useful AI, with evidence and responsibility.</h1>
+<p>A portfolio of four working projects covering grounded question answering, review analysis, research synthesis and workflow automation.</p></div></header>
+<main class="wrap"><section class="stats"><div class="stat"><b>04</b><span>Independent projects</span></div><div class="stat"><b>20</b><span>Evaluation rows prepared per project</span></div><div class="stat"><b>Human-led</b><span>Review and verification approach</span></div></section>
+<h2>Projects</h2><p class="intro">Presented in the same order as the KJSIT session exercises.</p>
+<section class="cards">
+<article class="card"><span class="num">01 / GROUNDING & RETRIEVAL</span><h3>Campus FAQ Agent</h3><p>A student help assistant that answers from a defined department FAQ and says when the supplied evidence is insufficient.</p><span class="tag">Grounding · Retrieval · Refusal</span><div class="links"><a href="projects/campusmate/PORTFOLIO_README.md">Project details ↗</a><a href="projects/campusmate/">Source folder ↗</a></div></article>
+<article class="card"><span class="num">02 / PROMPT DESIGN & EVALUATION</span><h3>Review Summariser</h3><p>Groups customer feedback into themes and drafts insights, with human approval before any response is published.</p><span class="tag">Prompting · Evaluation · Human review</span><div class="links"><a href="projects/reviewmate/PORTFOLIO_README.md">Project details ↗</a><a href="projects/reviewmate/">Source folder ↗</a></div></article>
+<article class="card"><span class="num">03 / SOURCE DISCIPLINE</span><h3>Research Brief Generator</h3><p>Builds a structured research brief from supplied evidence, keeping citations and fact-checking central.</p><span class="tag">Evidence · Citations · Fact-checking</span><div class="links"><a href="projects/sourcebrief/PORTFOLIO_README.md">Project details ↗</a><a href="projects/sourcebrief/">Source folder ↗</a></div></article>
+<article class="card"><span class="num">04 / TOOL USE & ERROR HANDLING</span><h3>Workflow Automation</h3><p>Checks spreadsheet records, flags exceptions and prepares a structured operational status note.</p><span class="tag">Automation · Structured output · Exceptions</span><div class="links"><a href="projects/flowguard/PORTFOLIO_README.md">Project details ↗</a><a href="projects/flowguard/">Source folder ↗</a></div></article>
+</section>
+<h2>What this portfolio demonstrates</h2><p class="intro">The four standards expected of a strong student portfolio.</p>
+<section class="principles">
+<div class="principle"><h3>01 · Short project write-ups</h3><p>Problem, approach, failures, measurement, limitations and next steps for each project.</p></div>
+<div class="principle"><h3>02 · Evidence of checking</h3><p>Evaluation sheets are provided for recording 20 test cases per project. Results must be run and entered honestly.</p></div>
+<div class="principle"><h3>03 · Responsible use</h3><p>No personal data in prompts, sources cited, and a human approval step before outputs are published or acted upon.</p></div>
+<div class="principle"><h3>04 · Clear communication</h3><p>A two-minute plain-English demo outline is provided for each project.</p></div>
+</section>
+<h2>Documentation</h2><p class="intro"><a href="responsible_ai/responsible_use.md">Responsible-use statement</a> · <a href="evaluation/">Evaluation sheets</a> · <a href="documentation/">Project write-ups</a> · <a href="videos/">Demo outlines</a></p>
+</main><footer>AI Project Portfolio · Built with Python and Streamlit project apps · Verify all outputs before relying on them.</footer></body></html>
